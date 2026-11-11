@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: srk-campus-backend
+    env: node
+    plan: free
+    buildCommand: cd backend && npm install && npm run build
+    startCommand: cd backend && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGODB_URI
+        value: mongodb+srv://USER:PASSWORD@cluster.mongodb.net/campus?retryWrites=true&w=majority
+      - key: JWT_SECRET
+        value: REPLACE_WITH_YOUR_SECRET
+      - key: JWT_REFRESH_SECRET
+        value: REPLACE_WITH_YOUR_SECRET
+      - key: QR_HMAC_SECRET
+        value: REPLACE_WITH_YOUR_SECRET
