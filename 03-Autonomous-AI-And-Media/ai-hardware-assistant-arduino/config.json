@@ -1,0 +1,12 @@
+{
+  "arduino_port": "COM3",
+  "google_mode": false,
+
+  "groq_api_key": "YOUR_GROQ_API_KEY",
+
+  "ollama": {
+    "enabled": true,
+    "url": "http://localhost:11434",
+    "model": "gemma3:1b"
+  }
+}
