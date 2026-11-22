@@ -19,7 +19,7 @@ is_safe_zone = false
 region_title = "Abandoned Hospital — Medical Annex & Wards"
 
 [node name="DayNightModulate" type="CanvasModulate" parent="."]
-
+color = Color(1, 1, 1, 1)
 [node name="SpawnPoint_default" type="Marker2D" parent="."]
 position = Vector2(80, 270)
 

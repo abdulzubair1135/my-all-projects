@@ -30,3 +30,11 @@ deepseek_profile/
 browser_data/
 storage/downloads/
 pipeline_output/
+ 
+chrome_profile/
+storage/downloads/
+*.bin
+*.mp4
+*.so
+*.apk
+

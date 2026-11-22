@@ -45,11 +45,11 @@ func _generate_ground() -> void:
 			elif x >= 3 and x <= 7 and y >= 4 and y <= 5:
 				tile_sprite.region_rect = Rect2(224, 0, 32, 32) # Oak floorboards
 			else:
-				# Grass with occasional wildflowers
-				if (x * 7 + y * 13) % 9 == 0:
-					tile_sprite.region_rect = Rect2(32, 0, 32, 32) # Flower grass
-				else:
-					tile_sprite.region_rect = Rect2(0, 0, 32, 32) # Plain grass
+					# Grass with VERY occasional wildflowers
+					if (x * 7 + y * 13) % 40 == 0:
+						tile_sprite.region_rect = Rect2(32, 0, 32, 32) # Flower grass (rare)
+					else:
+						tile_sprite.region_rect = Rect2(0, 0, 32, 32) # Plain grass
 			
 			ground_node.add_child(tile_sprite)
 
@@ -141,8 +141,9 @@ func _place_props() -> void:
 	var well_sprite = Sprite2D.new()
 	well_sprite.texture = props_texture
 	well_sprite.region_enabled = true
-	well_sprite.region_rect = Rect2(136, 0, 32, 48)
-	well_sprite.offset = Vector2(0, -20)
+	well_sprite.region_rect = Rect2(128, 0, 128, 128)
+	well_sprite.offset = Vector2(0, -64)
+	well_sprite.scale = Vector2(0.7, 0.7)
 	well.add_child(well_sprite)
 	
 	var well_col = CollisionShape2D.new()
@@ -179,8 +180,9 @@ func _place_props() -> void:
 	var chest_sprite = Sprite2D.new()
 	chest_sprite.texture = props_texture
 	chest_sprite.region_enabled = true
-	chest_sprite.region_rect = Rect2(176, 12, 32, 24)
-	chest_sprite.offset = Vector2(0, -8)
+	chest_sprite.region_rect = Rect2(0, 128, 128, 128)
+	chest_sprite.offset = Vector2(0, -48)
+	chest_sprite.scale = Vector2(0.6, 0.6)
 	chest.add_child(chest_sprite)
 	
 	var chest_col = CollisionShape2D.new()
@@ -243,8 +245,9 @@ func _spawn_tree(parent: Node2D, pos: Vector2) -> void:
 	var spr = Sprite2D.new()
 	spr.texture = props_texture
 	spr.region_enabled = true
-	spr.region_rect = Rect2(136, 56, 64, 96)
-	spr.offset = Vector2(0, -42)
+	spr.region_rect = Rect2(128, 128, 128, 128)
+	spr.offset = Vector2(0, -64)
+	spr.scale = Vector2(0.65, 0.65)
 	tree.add_child(spr)
 	
 	var col = CollisionShape2D.new()

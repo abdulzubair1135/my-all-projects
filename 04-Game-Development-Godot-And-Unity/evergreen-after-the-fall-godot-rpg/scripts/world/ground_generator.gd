@@ -70,7 +70,7 @@ static func _get_tile_for_coord(region_id: String, x: int, y: int, cols: int, ro
 			elif (x >= 8 and x <= 22 and y >= 4 and y <= 14):
 				return RECT_DIRT_ROAD
 			else:
-				if (x * 7 + y * 13) % 8 == 0:
+				if (x * 7 + y * 13) % 43 == 0:
 					return RECT_FLOWER
 				return RECT_GRASS
 
@@ -83,7 +83,7 @@ static func _get_tile_for_coord(region_id: String, x: int, y: int, cols: int, ro
 			elif x >= 18 and x <= 19 and y >= 3 and y <= 14:
 				return RECT_DIRT_ROAD
 			else:
-				if (x * 11 + y * 17) % 7 == 0:
+				if (x * 11 + y * 17) % 47 == 0:
 					return RECT_FLOWER
 				return RECT_GRASS
 
@@ -102,7 +102,7 @@ static func _get_tile_for_coord(region_id: String, x: int, y: int, cols: int, ro
 			elif x >= 14 and x <= 15 and y == 12:
 				return RECT_WOOD
 			else:
-				if (x * 5 + y * 11) % 9 == 0:
+				if (x * 5 + y * 11) % 41 == 0:
 					return RECT_FLOWER
 				return RECT_GRASS
 
@@ -137,7 +137,7 @@ static func _get_tile_for_coord(region_id: String, x: int, y: int, cols: int, ro
 			elif y >= 8 and y <= 12:
 				return RECT_BALLAST
 			else:
-				if (x * 7 + y * 5) % 8 == 0:
+				if (x * 7 + y * 5) % 45 == 0:
 					return RECT_FLOWER
 				return RECT_GRASS
 
@@ -150,6 +150,6 @@ static func _get_tile_for_coord(region_id: String, x: int, y: int, cols: int, ro
 			return RECT_CONCRETE
 
 		_: # Default: emerald grass with wildflower sprigs
-			if (x * 7 + y * 13) % 9 == 0:
+			if (x * 7 + y * 13) % 49 == 0:
 				return RECT_FLOWER
 			return RECT_GRASS

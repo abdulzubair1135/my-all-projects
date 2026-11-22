@@ -39,7 +39,7 @@ target_spawn = "default"
 region_title = "Greenwood Forest"
 
 [node name="DayNightModulate" type="CanvasModulate" parent="."]
-
+color = Color(1, 1, 1, 1)
 [node name="FarmManager" type="Node" parent="."]
 script = ExtResource("7_fman")
 
@@ -59,6 +59,7 @@ position = Vector2(210, 160)
 
 [node name="Sprite2D" type="Sprite2D" parent="Companion"]
 texture = ExtResource("3_danish")
+scale = Vector2(2.0, 2.0)
 offset = Vector2(0, -18)
 hframes = 6
 vframes = 4

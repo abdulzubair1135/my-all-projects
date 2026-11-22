@@ -12,52 +12,53 @@ def hex_to_rgba(hex_code, a=255):
 
 # Professional Palette
 P_CLEAR        = (0, 0, 0, 0)
-P_SHADOW_ALPHA = hex_to_rgba("#0d1217", 90)
+P_SHADOW_ALPHA = hex_to_rgba("#0a0f14", 100)
 
 # Nature Greens (Rich, seamless, soothing emerald tones)
-P_GRASS_BASE   = hex_to_rgba("#3d7343")
-P_GRASS_DARK   = hex_to_rgba("#2d5933")
-P_GRASS_LIGHT  = hex_to_rgba("#4f8f55")
-P_GRASS_TENDER = hex_to_rgba("#6bb872")
-P_FLOWER_YEL   = hex_to_rgba("#fbd34d")
+P_GRASS_BASE   = hex_to_rgba("#386c3d")
+P_GRASS_DARK   = hex_to_rgba("#2a522e")
+P_GRASS_LIGHT  = hex_to_rgba("#4a8550")
+P_GRASS_TENDER = hex_to_rgba("#61a468")
+P_FLOWER_YEL   = hex_to_rgba("#fcd34d")
 P_FLOWER_WHT   = hex_to_rgba("#f8fafc")
-P_FLOWER_CORE  = hex_to_rgba("#ea580c")
+P_FLOWER_CORE  = hex_to_rgba("#d97706")
 
 # Earth, Roads & Soil
-P_SOIL_DRY_B   = hex_to_rgba("#593f2c")
-P_SOIL_DRY_D   = hex_to_rgba("#422c1d")
-P_SOIL_DRY_L   = hex_to_rgba("#73533a")
+P_SOIL_DRY_B   = hex_to_rgba("#523824")
+P_SOIL_DRY_D   = hex_to_rgba("#382315")
+P_SOIL_DRY_L   = hex_to_rgba("#6b4c33")
+P_SOIL_DRY_M   = hex_to_rgba("#432c1c")
 
-P_SOIL_WET_B   = hex_to_rgba("#382315")
-P_SOIL_WET_D   = hex_to_rgba("#22140a")
-P_SOIL_WET_L   = hex_to_rgba("#4f321f")
+P_SOIL_WET_B   = hex_to_rgba("#2d1a0e")
+P_SOIL_WET_D   = hex_to_rgba("#1a0e06")
+P_SOIL_WET_L   = hex_to_rgba("#422817")
 P_SOIL_SPARK   = hex_to_rgba("#93c5fd")
 
-P_DIRT_ROAD_B  = hex_to_rgba("#82664d")
-P_DIRT_ROAD_D  = hex_to_rgba("#664d36")
-P_DIRT_ROAD_L  = hex_to_rgba("#9c7d60")
+P_DIRT_ROAD_B  = hex_to_rgba("#7a5d43")
+P_DIRT_ROAD_D  = hex_to_rgba("#5e442e")
+P_DIRT_ROAD_L  = hex_to_rgba("#967455")
 
 # Cobblestones (Natural river stones with warm mortar)
-P_COBBLE_BASE  = hex_to_rgba("#646c77")
-P_COBBLE_DARK  = hex_to_rgba("#474d56")
-P_COBBLE_LIGHT = hex_to_rgba("#86909e")
-P_MORTAR       = hex_to_rgba("#3a3e45")
+P_COBBLE_BASE  = hex_to_rgba("#626a75")
+P_COBBLE_DARK  = hex_to_rgba("#424750")
+P_COBBLE_LIGHT = hex_to_rgba("#828c9b")
+P_MORTAR       = hex_to_rgba("#363a41")
 
 # Wood & Architecture
-P_WOOD_BASE    = hex_to_rgba("#6e4f35")
-P_WOOD_DARK    = hex_to_rgba("#4e3623")
-P_WOOD_LIGHT   = hex_to_rgba("#8f6746")
-P_WOOD_NAIL    = hex_to_rgba("#291c12")
+P_WOOD_BASE    = hex_to_rgba("#6b4c30")
+P_WOOD_DARK    = hex_to_rgba("#4a321d")
+P_WOOD_LIGHT   = hex_to_rgba("#8c6441")
+P_WOOD_NAIL    = hex_to_rgba("#26170d")
 
 # Water & Lake
-P_WATER_DEEP   = hex_to_rgba("#23486a")
-P_WATER_BASE   = hex_to_rgba("#32638f")
-P_WATER_LIGHT  = hex_to_rgba("#487ea8")
+P_WATER_DEEP   = hex_to_rgba("#1e3f5d")
+P_WATER_BASE   = hex_to_rgba("#2e5b84")
+P_WATER_LIGHT  = hex_to_rgba("#43759e")
 P_WATER_CREST  = hex_to_rgba("#93c5fd")
 
 # Shoreline Sand & Gravel
-P_SAND_BASE    = hex_to_rgba("#a99171")
-P_SAND_DARK    = hex_to_rgba("#8c7558")
+P_SAND_BASE    = hex_to_rgba("#a68d6c")
+P_SAND_DARK    = hex_to_rgba("#876f51")
 P_SAND_LIGHT   = hex_to_rgba("#c4ad8d")
 
 # Structural / Urban Tiles
@@ -79,25 +80,25 @@ P_SKIN_SHADOW  = hex_to_rgba("#dfa776")
 P_ARCHI_HAIR_D = hex_to_rgba("#4e2213")
 P_ARCHI_HAIR_M = hex_to_rgba("#7d3c22")
 P_ARCHI_HAIR_L = hex_to_rgba("#a75432")
-P_ARCHI_APRON  = hex_to_rgba("#284d34")
-P_ARCHI_APRON_L= hex_to_rgba("#3c6f4c")
-P_ARCHI_SHIRT  = hex_to_rgba("#f1f5f9")
-P_LEATHER_BOOT = hex_to_rgba("#382316")
+P_ARCHI_APRON  = hex_to_rgba("#254830")
+P_ARCHI_APRON_L= hex_to_rgba("#366845")
+P_ARCHI_SHIRT  = hex_to_rgba("#eef2f6")
+P_LEATHER_BOOT = hex_to_rgba("#362013")
 
 # Characters: Danish
-P_DANISH_HAIR  = hex_to_rgba("#1b1f24")
-P_DANISH_HAIR_L= hex_to_rgba("#323942")
-P_DANISH_VEST  = hex_to_rgba("#4a3b30")
-P_DANISH_SHIRT = hex_to_rgba("#3b4252")
+P_DANISH_HAIR  = hex_to_rgba("#1a1e23")
+P_DANISH_HAIR_L= hex_to_rgba("#313841")
+P_DANISH_VEST  = hex_to_rgba("#45362b")
+P_DANISH_SHIRT = hex_to_rgba("#373d4b")
 P_BRASS_GOLD   = hex_to_rgba("#eab308")
 P_STEEL_GREY   = hex_to_rgba("#94a3b8")
 P_BLADE_WHITE  = hex_to_rgba("#ffffff")
 P_WARNING_RED  = hex_to_rgba("#dc2626")
 
 # Infected
-P_ZOMBIE_FLESH = hex_to_rgba("#52614b")
-P_ZOMBIE_DARK  = hex_to_rgba("#364232")
-P_ZOMBIE_PALE  = hex_to_rgba("#728269")
+P_ZOMBIE_FLESH = hex_to_rgba("#506148")
+P_ZOMBIE_DARK  = hex_to_rgba("#34412f")
+P_ZOMBIE_PALE  = hex_to_rgba("#6e8264")
 P_ZOMBIE_EYE_Y = hex_to_rgba("#facc15")
 P_ZOMBIE_EYE_R = hex_to_rgba("#ef4444")
 
@@ -133,7 +134,7 @@ def generate_tileset(path):
                             draw.point([tx + x, ty + y], fill=P_GRASS_LIGHT)
                         elif (x * 7 + y * 3) % 7 == 0:
                             draw.point([tx + x, ty + y], fill=P_GRASS_DARK)
-                # Buttercups and daisies
+                # Buttercups and daisies (pure flower petals)
                 draw.point([tx + 8, ty + 10], fill=P_FLOWER_YEL)
                 draw.point([tx + 7, ty + 10], fill=P_FLOWER_YEL)
                 draw.point([tx + 8, ty + 11], fill=P_FLOWER_CORE)
@@ -142,25 +143,29 @@ def generate_tileset(path):
                 draw.point([tx + 14, ty + 24], fill=P_FLOWER_YEL)
 
             elif idx == 2:
-                # Tile 2: Dry Tilled Garden Soil (furrowed ridges)
+                # Tile 2: Organic Crumbly Dry Tilled Soil (Stardew style plot)
                 draw.rectangle([tx, ty, tx + 31, ty + 31], fill=P_SOIL_DRY_B)
-                for y in range(3, 30, 6):
-                    draw.line([tx + 2, ty + y, tx + 29, ty + y], fill=P_SOIL_DRY_L, width=2)
-                    draw.line([tx + 2, ty + y + 2, tx + 29, ty + y + 2], fill=P_SOIL_DRY_D, width=1)
-                draw.point([tx + 9, ty + 15], fill=P_SOIL_DRY_L)
-                draw.point([tx + 21, ty + 27], fill=P_SOIL_DRY_L)
+                draw.rectangle([tx + 1, ty + 1, tx + 30, ty + 30], outline=P_SOIL_DRY_D)
+                for sx in range(3, 29, 3):
+                    for sy in range(3, 29, 3):
+                        if (sx * 7 + sy * 5) % 4 == 0:
+                            draw.point([tx + sx, ty + sy], fill=P_SOIL_DRY_L)
+                        elif (sx * 3 + sy * 7) % 5 == 0:
+                            draw.point([tx + sx, ty + sy], fill=P_SOIL_DRY_M)
 
             elif idx == 3:
-                # Tile 3: Watered Tilled Soil (deep rich loam with glisten)
+                # Tile 3: Watered Rich Loam Soil (dark moist earth with fresh sheen)
                 draw.rectangle([tx, ty, tx + 31, ty + 31], fill=P_SOIL_WET_B)
-                for y in range(3, 30, 6):
-                    draw.line([tx + 2, ty + y, tx + 29, ty + y], fill=P_SOIL_WET_L, width=2)
-                    draw.line([tx + 2, ty + y + 2, tx + 29, ty + y + 2], fill=P_SOIL_WET_D, width=1)
-                draw.point([tx + 8, ty + 9], fill=P_SOIL_SPARK)
-                draw.point([tx + 20, ty + 21], fill=P_SOIL_SPARK)
+                draw.rectangle([tx + 1, ty + 1, tx + 30, ty + 30], outline=P_SOIL_WET_D)
+                for sx in range(3, 29, 3):
+                    for sy in range(3, 29, 3):
+                        if (sx * 7 + sy * 5) % 4 == 0:
+                            draw.point([tx + sx, ty + sy], fill=P_SOIL_WET_L)
+                draw.point([tx + 7, ty + 8], fill=P_SOIL_SPARK)
+                draw.point([tx + 23, ty + 18], fill=P_SOIL_SPARK)
 
             elif idx == 4:
-                # Tile 4: River Cobblestone Pavers (natural interlocking stones)
+                # Tile 4: River Cobblestone Pavers (clean, rounded natural stones)
                 draw.rectangle([tx, ty, tx + 31, ty + 31], fill=P_MORTAR)
                 stones = [
                     (2, 2, 13, 13), (16, 2, 29, 11),
@@ -235,7 +240,6 @@ def generate_tileset(path):
                         draw.point([tx + x + 2, ty + y + 2], fill=P_BALLAST_DARK)
 
             else:
-                # Fill remaining tiles with meadow grass variants
                 draw.rectangle([tx, ty, tx + 31, ty + 31], fill=P_GRASS_BASE)
                 if idx % 2 == 0:
                     draw.point([tx + 14, ty + 14], fill=P_GRASS_LIGHT)
@@ -252,16 +256,14 @@ def generate_farm_props(path):
     draw = ImageDraw.Draw(img)
 
     # 1. Farmhouse (0, 0 to 128, 128)
-    # Stone foundation (y: 96 to 124)
     draw.rectangle([8, 96, 120, 124], fill=P_COBBLE_BASE)
     draw.rectangle([6, 122, 122, 126], fill=P_COBBLE_DARK)
-    # Timber log walls (y: 48 to 96)
     draw.rectangle([12, 48, 116, 96], fill=P_WOOD_BASE)
     for bx in [12, 40, 64, 88, 114]:
         draw.rectangle([bx - 2, 48, bx + 2, 96], fill=P_WOOD_DARK)
     draw.rectangle([12, 48, 116, 52], fill=P_WOOD_DARK)
     draw.rectangle([12, 92, 116, 96], fill=P_WOOD_DARK)
-    # Windows with warm interior amber glow
+    # Warm amber lit windows
     draw.rectangle([20, 60, 36, 78], fill=hex_to_rgba("#fde68a"), outline=P_WOOD_DARK, width=2)
     draw.line([28, 60, 28, 78], fill=P_WOOD_DARK)
     draw.line([20, 69, 36, 69], fill=P_WOOD_DARK)
@@ -300,9 +302,7 @@ def generate_farm_props(path):
 
     # 4. Lush Pine Tree (64 x 96 at 136, 56)
     tx, ty = 136, 56
-    # Trunk
     draw.rectangle([tx + 27, ty + 60, tx + 37, ty + 94], fill=P_WOOD_DARK)
-    # Foliage tiers (rich evergreen pine)
     c_p1 = hex_to_rgba("#225e34")
     c_p2 = hex_to_rgba("#1b4d2b")
     c_p3 = hex_to_rgba("#133b20")
@@ -315,7 +315,7 @@ def generate_farm_props(path):
     print(f"Generated clean master farm props: {path}")
 
 # ==============================================================================
-# 3. ARCHI SPRITESHEET (192x192: 4 dirs x 6 frames)
+# 3. HIGH-RES PROPORTIONED ARCHI SPRITESHEET (192x192: 4 dirs x 6 frames)
 # ==============================================================================
 def generate_archi_spritesheet(path):
     img = Image.new("RGBA", (192, 192), P_CLEAR)
@@ -325,59 +325,72 @@ def generate_archi_spritesheet(path):
         y_base = row * 48
         for col in range(6):
             x_base = col * 32
-            draw.ellipse([x_base + 9, y_base + 42, x_base + 23, y_base + 46], fill=P_SHADOW_ALPHA)
+            # Solid ground shadow
+            draw.ellipse([x_base + 6, y_base + 41, x_base + 26, y_base + 46], fill=P_SHADOW_ALPHA)
 
             bob = 1 if col in [1, 3] else 0
-            stride = -1 if col == 1 else (1 if col == 3 else 0)
+            stride = -2 if col == 1 else (2 if col == 3 else 0)
 
-            # Boots & Legs
-            leg_y = y_base + 35 - bob
-            draw.rectangle([x_base + 12 - stride, leg_y, x_base + 14 - stride, leg_y + 5], fill=P_ARCHI_HAIR_D)
-            draw.rectangle([x_base + 17 + stride, leg_y, x_base + 19 + stride, leg_y + 5], fill=P_ARCHI_HAIR_D)
-            draw.rectangle([x_base + 11 - stride, leg_y + 5, x_base + 15 - stride, leg_y + 9], fill=P_LEATHER_BOOT)
-            draw.rectangle([x_base + 16 + stride, leg_y + 5, x_base + 20 + stride, leg_y + 9], fill=P_LEATHER_BOOT)
+            # Boots & Legs (solid 14-16px stance)
+            leg_y = y_base + 34 - bob
+            # Brown herbalist trousers
+            draw.rectangle([x_base + 9 - stride, leg_y, x_base + 14 - stride, leg_y + 6], fill=P_ARCHI_HAIR_D)
+            draw.rectangle([x_base + 17 + stride, leg_y, x_base + 22 + stride, leg_y + 6], fill=P_ARCHI_HAIR_D)
+            # Sturdy travel boots
+            draw.rectangle([x_base + 8 - stride, leg_y + 6, x_base + 14 - stride, leg_y + 10], fill=P_LEATHER_BOOT)
+            draw.rectangle([x_base + 17 + stride, leg_y + 6, x_base + 23 + stride, leg_y + 10], fill=P_LEATHER_BOOT)
 
-            # Torso & Herbalist Apron
-            torso_y = y_base + 20 - bob
-            draw.rectangle([x_base + 11, torso_y, x_base + 20, torso_y + 15], fill=P_ARCHI_SHIRT)
-            draw.rectangle([x_base + 12, torso_y + 3, x_base + 19, torso_y + 14], fill=P_ARCHI_APRON)
-            draw.rectangle([x_base + 13, torso_y + 3, x_base + 18, torso_y + 7], fill=P_ARCHI_APRON_L)
-            draw.line([x_base + 12, torso_y + 8, x_base + 19, torso_y + 8], fill=P_LEATHER_BOOT)
-            draw.point([x_base + 18, torso_y + 9], fill=P_BRASS_GOLD)
+            # Torso & Herbalist Apron (16px wide solid body)
+            torso_y = y_base + 19 - bob
+            # White canvas shirt base
+            draw.rectangle([x_base + 8, torso_y, x_base + 23, torso_y + 15], fill=P_ARCHI_SHIRT)
+            # Forest green tunic / apron
+            draw.rectangle([x_base + 10, torso_y + 2, x_base + 21, torso_y + 14], fill=P_ARCHI_APRON)
+            draw.rectangle([x_base + 11, torso_y + 2, x_base + 20, torso_y + 7], fill=P_ARCHI_APRON_L)
+            # Leather utility belt
+            draw.line([x_base + 9, torso_y + 8, x_base + 22, torso_y + 8], fill=P_LEATHER_BOOT, width=2)
+            draw.point([x_base + 20, torso_y + 9], fill=P_BRASS_GOLD)
 
-            # Head & Auburn Hair
-            head_y = y_base + 8 - bob
-            draw.rectangle([x_base + 11, head_y + 4, x_base + 20, head_y + 13], fill=P_SKIN)
-            draw.rectangle([x_base + 10, head_y, x_base + 21, head_y + 5], fill=P_ARCHI_HAIR_M)
-            draw.rectangle([x_base + 9, head_y + 2, x_base + 11, head_y + 11], fill=P_ARCHI_HAIR_D)
-            draw.rectangle([x_base + 20, head_y + 2, x_base + 22, head_y + 11], fill=P_ARCHI_HAIR_D)
+            # Hands on sides
+            draw.rectangle([x_base + 7, torso_y + 8, x_base + 9, torso_y + 12], fill=P_SKIN)
+            draw.rectangle([x_base + 22, torso_y + 8, x_base + 24, torso_y + 12], fill=P_SKIN)
 
-            if row == 0: # Facing Down
-                draw.point([x_base + 13, head_y + 8], fill=P_ARCHI_HAIR_D)
-                draw.point([x_base + 18, head_y + 8], fill=P_ARCHI_HAIR_D)
+            # Head & Auburn Hair (16px wide expressive portrait silhouette)
+            head_y = y_base + 6 - bob
+            draw.rectangle([x_base + 9, head_y + 3, x_base + 22, head_y + 13], fill=P_SKIN)
+            # Auburn hair dome
+            draw.rectangle([x_base + 8, head_y, x_base + 23, head_y + 5], fill=P_ARCHI_HAIR_M)
+            draw.rectangle([x_base + 7, head_y + 2, x_base + 9, head_y + 12], fill=P_ARCHI_HAIR_D)
+            draw.rectangle([x_base + 22, head_y + 2, x_base + 24, head_y + 12], fill=P_ARCHI_HAIR_D)
+
+            if row == 0: # Down
+                # Eyes and nose
+                draw.rectangle([x_base + 11, head_y + 7, x_base + 13, head_y + 9], fill=P_ARCHI_HAIR_D)
+                draw.rectangle([x_base + 18, head_y + 7, x_base + 20, head_y + 9], fill=P_ARCHI_HAIR_D)
                 draw.point([x_base + 15, head_y + 11], fill=P_SKIN_SHADOW)
-            elif row == 1: # Facing Up
-                draw.rectangle([x_base + 11, head_y + 2, x_base + 20, head_y + 12], fill=P_ARCHI_HAIR_M)
-            elif row == 2: # Facing Left
-                draw.point([x_base + 12, head_y + 8], fill=P_ARCHI_HAIR_D)
-            elif row == 3: # Facing Right
-                draw.point([x_base + 19, head_y + 8], fill=P_ARCHI_HAIR_D)
+                draw.line([x_base + 14, head_y + 12, x_base + 17, head_y + 12], fill=P_ARCHI_HAIR_D)
+            elif row == 1: # Up
+                draw.rectangle([x_base + 8, head_y + 2, x_base + 23, head_y + 12], fill=P_ARCHI_HAIR_M)
+            elif row == 2: # Left
+                draw.rectangle([x_base + 10, head_y + 7, x_base + 12, head_y + 9], fill=P_ARCHI_HAIR_D)
+            elif row == 3: # Right
+                draw.rectangle([x_base + 19, head_y + 7, x_base + 21, head_y + 9], fill=P_ARCHI_HAIR_D)
 
-            # Combat / Swing in Frame 4
+            # Attack Swing (Frame 4)
             if col == 4:
-                w_x = x_base + 22 if row != 2 else x_base + 2
-                w_y = y_base + 16
-                draw.line([w_x, w_y, w_x + 5, w_y - 8], fill=P_BLADE_WHITE, width=2)
-                draw.point([w_x + 6, w_y - 9], fill=P_STEEL_GREY)
+                w_x = x_base + 23 if row != 2 else x_base + 1
+                w_y = y_base + 14
+                draw.line([w_x, w_y, w_x + 6, w_y - 8], fill=P_BLADE_WHITE, width=2)
+                draw.point([w_x + 7, w_y - 9], fill=P_STEEL_GREY)
             elif col == 5: # Hurt flash
-                draw.rectangle([x_base + 11, torso_y + 2, x_base + 20, torso_y + 6], fill=P_WARNING_RED)
+                draw.rectangle([x_base + 8, torso_y + 2, x_base + 23, torso_y + 8], fill=P_WARNING_RED)
 
     os.makedirs(os.path.dirname(path), exist_ok=True)
     img.save(path)
     print(f"Generated clean professional Archi sheet: {path}")
 
 # ==============================================================================
-# 4. DANISH SPRITESHEET (192x192: 4 dirs x 6 frames)
+# 4. HIGH-RES PROPORTIONED DANISH SPRITESHEET (192x192: 4 dirs x 6 frames)
 # ==============================================================================
 def generate_danish_spritesheet(path):
     img = Image.new("RGBA", (192, 192), P_CLEAR)
@@ -387,50 +400,50 @@ def generate_danish_spritesheet(path):
         y_base = row * 48
         for col in range(6):
             x_base = col * 32
-            draw.ellipse([x_base + 9, y_base + 42, x_base + 23, y_base + 46], fill=P_SHADOW_ALPHA)
+            draw.ellipse([x_base + 6, y_base + 41, x_base + 26, y_base + 46], fill=P_SHADOW_ALPHA)
 
             bob = 1 if col in [1, 3] else 0
-            stride = -1 if col == 1 else (1 if col == 3 else 0)
+            stride = -2 if col == 1 else (2 if col == 3 else 0)
 
-            # Boots & Cargo Pants
-            leg_y = y_base + 35 - bob
-            draw.rectangle([x_base + 11 - stride, leg_y, x_base + 14 - stride, leg_y + 5], fill=P_DANISH_SHIRT)
-            draw.rectangle([x_base + 17 + stride, leg_y, x_base + 20 + stride, leg_y + 5], fill=P_DANISH_SHIRT)
-            draw.rectangle([x_base + 10 - stride, leg_y + 5, x_base + 15 - stride, leg_y + 9], fill=hex_to_rgba("#18191b"))
-            draw.rectangle([x_base + 16 + stride, leg_y + 5, x_base + 21 + stride, leg_y + 9], fill=hex_to_rgba("#18191b"))
+            # Boots & Cargo Pants (16px stance)
+            leg_y = y_base + 34 - bob
+            draw.rectangle([x_base + 8 - stride, leg_y, x_base + 14 - stride, leg_y + 6], fill=P_DANISH_SHIRT)
+            draw.rectangle([x_base + 17 + stride, leg_y, x_base + 23 + stride, leg_y + 6], fill=P_DANISH_SHIRT)
+            draw.rectangle([x_base + 7 - stride, leg_y + 6, x_base + 14 - stride, leg_y + 10], fill=hex_to_rgba("#18191b"))
+            draw.rectangle([x_base + 17 + stride, leg_y + 6, x_base + 24 + stride, leg_y + 10], fill=hex_to_rgba("#18191b"))
 
             # Heavy Scavenger Torso
-            torso_y = y_base + 20 - bob
-            draw.rectangle([x_base + 10, torso_y, x_base + 21, torso_y + 15], fill=P_DANISH_VEST)
+            torso_y = y_base + 19 - bob
+            draw.rectangle([x_base + 7, torso_y, x_base + 24, torso_y + 15], fill=P_DANISH_VEST)
             draw.line([x_base + 15, torso_y, x_base + 15, torso_y + 15], fill=P_DANISH_HAIR, width=2)
-            draw.line([x_base + 10, torso_y + 11, x_base + 21, torso_y + 11], fill=hex_to_rgba("#18191b"), width=2)
-            draw.point([x_base + 15, torso_y + 11], fill=P_BRASS_GOLD)
+            draw.line([x_base + 7, torso_y + 9, x_base + 24, torso_y + 9], fill=hex_to_rgba("#18191b"), width=2)
+            draw.point([x_base + 15, torso_y + 9], fill=P_BRASS_GOLD)
 
             # Head & Dark Hair
-            head_y = y_base + 8 - bob
-            draw.rectangle([x_base + 11, head_y + 4, x_base + 20, head_y + 13], fill=P_SKIN)
-            draw.rectangle([x_base + 10, head_y, x_base + 21, head_y + 4], fill=P_DANISH_HAIR)
-            draw.rectangle([x_base + 9, head_y + 1, x_base + 11, head_y + 8], fill=P_DANISH_HAIR)
-            draw.rectangle([x_base + 20, head_y + 1, x_base + 22, head_y + 8], fill=P_DANISH_HAIR)
+            head_y = y_base + 6 - bob
+            draw.rectangle([x_base + 9, head_y + 3, x_base + 22, head_y + 13], fill=P_SKIN)
+            draw.rectangle([x_base + 8, head_y, x_base + 23, head_y + 4], fill=P_DANISH_HAIR)
+            draw.rectangle([x_base + 7, head_y + 1, x_base + 9, head_y + 8], fill=P_DANISH_HAIR)
+            draw.rectangle([x_base + 22, head_y + 1, x_base + 24, head_y + 8], fill=P_DANISH_HAIR)
 
             if row == 0:
-                draw.point([x_base + 13, head_y + 7], fill=P_DANISH_HAIR)
-                draw.point([x_base + 18, head_y + 7], fill=P_DANISH_HAIR)
-                draw.line([x_base + 12, head_y + 11, x_base + 19, head_y + 11], fill=P_SKIN_SHADOW)
+                draw.rectangle([x_base + 11, head_y + 6, x_base + 13, head_y + 8], fill=P_DANISH_HAIR)
+                draw.rectangle([x_base + 18, head_y + 6, x_base + 20, head_y + 8], fill=P_DANISH_HAIR)
+                draw.line([x_base + 11, head_y + 11, x_base + 20, head_y + 11], fill=P_SKIN_SHADOW)
             elif row == 1:
-                draw.rectangle([x_base + 10, head_y + 2, x_base + 21, head_y + 11], fill=P_DANISH_HAIR)
+                draw.rectangle([x_base + 8, head_y + 2, x_base + 23, head_y + 11], fill=P_DANISH_HAIR)
             elif row == 2:
-                draw.point([x_base + 12, head_y + 7], fill=P_DANISH_HAIR)
+                draw.rectangle([x_base + 10, head_y + 6, x_base + 12, head_y + 8], fill=P_DANISH_HAIR)
             elif row == 3:
-                draw.point([x_base + 19, head_y + 7], fill=P_DANISH_HAIR)
+                draw.rectangle([x_base + 19, head_y + 6, x_base + 21, head_y + 8], fill=P_DANISH_HAIR)
 
             if col == 4: # Heavy Cleaver Swing
-                w_x = x_base + 23 if row != 2 else x_base + 1
-                w_y = y_base + 14
-                draw.rectangle([w_x, w_y - 4, w_x + 6, w_y + 4], fill=P_STEEL_GREY)
+                w_x = x_base + 24 if row != 2 else x_base + 1
+                w_y = y_base + 13
+                draw.rectangle([w_x, w_y - 4, w_x + 7, w_y + 4], fill=P_STEEL_GREY)
                 draw.line([w_x - 3, w_y, w_x, w_y], fill=P_WOOD_BASE, width=2)
             elif col == 5:
-                draw.rectangle([x_base + 11, torso_y + 2, x_base + 21, torso_y + 6], fill=P_WARNING_RED)
+                draw.rectangle([x_base + 7, torso_y + 2, x_base + 24, torso_y + 7], fill=P_WARNING_RED)
 
     os.makedirs(os.path.dirname(path), exist_ok=True)
     img.save(path)
@@ -440,45 +453,45 @@ def generate_danish_spritesheet(path):
 # 5. INFECTED SPRITESHEETS (drifter & sprinter)
 # ==============================================================================
 def generate_infected_sheets(drifter_path, sprinter_path):
-    # Drifter
+    # Drifter: 16px wide shambling rotting corpse
     d_img = Image.new("RGBA", (192, 192), P_CLEAR)
     d_draw = ImageDraw.Draw(d_img)
     for row in range(4):
         for col in range(6):
             x = col * 32
             y = row * 48
-            d_draw.ellipse([x + 9, y + 42, x + 23, y + 46], fill=P_SHADOW_ALPHA)
+            d_draw.ellipse([x + 6, y + 41, x + 26, y + 46], fill=P_SHADOW_ALPHA)
             tilt = 1 if col % 2 == 1 else -1
             # Rotted body
-            d_draw.rectangle([x + 11, y + 21, x + 20, y + 36], fill=P_ZOMBIE_FLESH)
-            d_draw.rectangle([x + 11, y + 22, x + 16, y + 33], fill=P_STONE_SLAB_D)
+            d_draw.rectangle([x + 8, y + 19, x + 23, y + 36], fill=P_ZOMBIE_FLESH)
+            d_draw.rectangle([x + 8, y + 20, x + 16, y + 34], fill=P_STONE_SLAB_D)
             # Head & glowing yellow eyes
-            d_draw.rectangle([x + 11 + tilt, y + 10, x + 20 + tilt, y + 20], fill=P_ZOMBIE_FLESH)
-            d_draw.rectangle([x + 11 + tilt, y + 9, x + 19 + tilt, y + 12], fill=P_ZOMBIE_DARK)
+            d_draw.rectangle([x + 9 + tilt, y + 7, x + 22 + tilt, y + 19], fill=P_ZOMBIE_FLESH)
+            d_draw.rectangle([x + 9 + tilt, y + 6, x + 21 + tilt, y + 10], fill=P_ZOMBIE_DARK)
             if row != 1:
-                d_draw.point([x + 13 + tilt, y + 14], fill=P_ZOMBIE_EYE_Y)
-                d_draw.point([x + 17 + tilt, y + 14], fill=P_ZOMBIE_EYE_Y)
+                d_draw.rectangle([x + 11 + tilt, y + 12, x + 13 + tilt, y + 14], fill=P_ZOMBIE_EYE_Y)
+                d_draw.rectangle([x + 18 + tilt, y + 12, x + 20 + tilt, y + 14], fill=P_ZOMBIE_EYE_Y)
             if col == 4:
-                d_draw.line([x + 20, y + 22, x + 28, y + 26], fill=P_ZOMBIE_FLESH, width=2)
-                d_draw.point([x + 28, y + 26], fill=P_WARNING_RED)
+                d_draw.line([x + 22, y + 21, x + 29, y + 25], fill=P_ZOMBIE_FLESH, width=2)
+                d_draw.point([x + 29, y + 25], fill=P_WARNING_RED)
     os.makedirs(os.path.dirname(drifter_path), exist_ok=True)
     d_img.save(drifter_path)
 
-    # Sprinter
+    # Sprinter: 16px hunched predator
     s_img = Image.new("RGBA", (192, 192), P_CLEAR)
     s_draw = ImageDraw.Draw(s_img)
     for row in range(4):
         for col in range(6):
             x = col * 32
             y = row * 48
-            s_draw.ellipse([x + 8, y + 42, x + 24, y + 46], fill=P_SHADOW_ALPHA)
-            s_draw.rectangle([x + 10, y + 24, x + 22, y + 37], fill=P_ZOMBIE_DARK)
-            s_draw.rectangle([x + 11, y + 15, x + 20, y + 24], fill=P_ZOMBIE_FLESH)
+            s_draw.ellipse([x + 6, y + 41, x + 26, y + 46], fill=P_SHADOW_ALPHA)
+            s_draw.rectangle([x + 7, y + 22, x + 24, y + 37], fill=P_ZOMBIE_DARK)
+            s_draw.rectangle([x + 8, y + 12, x + 22, y + 23], fill=P_ZOMBIE_FLESH)
             if row != 1:
-                s_draw.point([x + 13, y + 18], fill=P_ZOMBIE_EYE_R)
-                s_draw.point([x + 18, y + 18], fill=P_ZOMBIE_EYE_R)
+                d_draw.rectangle([x + 11, y + 16, x + 13, y + 18], fill=P_ZOMBIE_EYE_R)
+                d_draw.rectangle([x + 18, y + 16, x + 20, y + 18], fill=P_ZOMBIE_EYE_R)
             if col in [1, 2, 4]:
-                s_draw.line([x + 21, y + 28, x + 27, y + 34], fill=P_STEEL_GREY)
+                s_draw.line([x + 23, y + 26, x + 29, y + 33], fill=P_STEEL_GREY)
     os.makedirs(os.path.dirname(sprinter_path), exist_ok=True)
     s_img.save(sprinter_path)
     print(f"Generated clean infected sheets: {drifter_path}, {sprinter_path}")

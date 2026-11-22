@@ -3,7 +3,7 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "YOUR_GEMINI_API_KEY",
+  apiKey: "AIzaSyA_wRpYMpjyWvCaLMGY64n_dLJ7tXPEjTc",
   authDomain: "intaract-9b396.firebaseapp.com",
   projectId: "intaract-9b396",
   storageBucket: "intaract-9b396.firebasestorage.app",

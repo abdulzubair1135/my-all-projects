@@ -69,16 +69,16 @@ func _spawn_animals() -> void:
 	animals_container.y_sort_enabled = true
 	add_child(animals_container)
 	
-	# Spawn Chicken "Clucky"
+	# Spawn Chicken "Clucky" near the well
 	var chick: FarmAnimal = ANIMAL_SCENE.instantiate()
-	chick.position = Vector2(260, 220)
+	chick.position = Vector2(350, 180)
 	chick.animal_type = "chicken"
 	chick.animal_name = "Clucky"
 	animals_container.add_child(chick)
 	
-	# Spawn Cow "Bessie"
+	# Spawn Cow "Bessie" in the pasture
 	var cow: FarmAnimal = ANIMAL_SCENE.instantiate()
-	cow.position = Vector2(340, 230)
+	cow.position = Vector2(520, 240)
 	cow.animal_type = "cow"
 	cow.animal_name = "Bessie"
 	animals_container.add_child(cow)
@@ -89,9 +89,9 @@ func _spawn_npcs() -> void:
 	npcs_container.y_sort_enabled = true
 	add_child(npcs_container)
 	
-	# Spawn Thomas (Master Farmer & Mentor)
+	# Spawn Thomas (Master Farmer & Mentor) near the garden
 	var thomas: NPCBase = NPC_SCENE.instantiate()
-	thomas.position = Vector2(260, 290)
+	thomas.position = Vector2(250, 350)
 	thomas.npc_id = "npc_thomas"
 	npcs_container.add_child(thomas)
 

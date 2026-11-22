@@ -84,9 +84,9 @@ if not exist ".env" (
         echo SERVER_PORT=8082 > .env
         echo PORT=8082 >> .env
         echo SUPABASE_URL=https://loqiqdgnjgozeixepfkk.supabase.co >> .env
-        echo SUPABASE_KEY=sb_secret_your_supabase_secret_key_here >> .env
-        echo SUPABASE_SERVICE_ROLE_KEY=sb_secret_your_supabase_secret_key_here >> .env
-        echo SUPABASE_ANON_KEY=sb_publishable_your_supabase_anon_key_here >> .env
+        echo SUPABASE_KEY=YOUR_SUPABASE_SERVICE_ROLE_KEY >> .env
+        echo SUPABASE_SERVICE_ROLE_KEY=YOUR_SUPABASE_SERVICE_ROLE_KEY >> .env
+        echo SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY >> .env
         echo   [AUTO-FIX] Generated new production .env configuration.
     )
 ) else (

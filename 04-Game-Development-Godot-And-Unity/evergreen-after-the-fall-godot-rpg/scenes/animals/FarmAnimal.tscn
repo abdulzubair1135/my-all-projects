@@ -17,6 +17,7 @@ script = ExtResource("1_anim")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 texture = ExtResource("2_chick")
+scale = Vector2(1.8, 1.8)
 offset = Vector2(0, -8)
 hframes = 2
 vframes = 2

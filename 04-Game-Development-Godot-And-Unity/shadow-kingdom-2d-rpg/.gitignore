@@ -1,3 +1,29 @@
-# Godot 4+ specific ignores
+# .gitignore for Godot 4 Project
+
+# Godot-specific ignores
 .godot/
-/android/
+*.uid
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large binary files - keep PNGs but skip very large raw AI images
+*.jpg
+*.jpeg
+
+# Godot export files
+export_presets.cfg
+android/
+
+# Editor specific
+.vs/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large game asset binaries (optional - comment out if you want them in git)
+# ShadowKingdom/pixel art/*.png
