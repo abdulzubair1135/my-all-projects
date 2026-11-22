@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Warning Mascot -->
+  <circle cx="150" cy="80" r="45" stroke="#F59E0B" stroke-width="8" fill="#1E293B" />
+  <!-- Alert eyes -->
+  <circle cx="135" cy="74" r="6" fill="#EF4444" />
+  <circle cx="165" cy="74" r="6" fill="#EF4444" />
+  <line x1="135" y1="96" x2="165" y2="96" stroke="#EF4444" stroke-width="4" stroke-linecap="round" />
+  <!-- Warning sign badge held -->
+  <polygon points="65,90 95,140 35,140" fill="#F59E0B" stroke="#FFFFFF" stroke-width="3" />
+  <text x="61" y="132" font-size="20" font-weight="bold" fill="#000000">!</text>
+  <!-- Spine -->
+  <line x1="150" y1="125" x2="150" y2="250" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <!-- Left hand holding sign up -->
+  <path d="M 150 155 L 100 160 L 65 140" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <!-- Right hand stop gesture -->
+  <path d="M 150 155 L 210 150 L 235 130" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <!-- Legs braced -->
+  <line x1="150" y1="250" x2="105" y2="360" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <line x1="150" y1="250" x2="195" y2="360" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+</svg>

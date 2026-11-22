@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClipForge AI - Autonomous Clipping & Publishing Platform</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand-section">
+        <div class="brand-logo">CF</div>
+        <div>
+          <div class="brand-title">ClipForge AI</div>
+        </div>
+        <span class="brand-badge">PROD</span>
+      </div>
+
+      <ul class="nav-links">
+        <li class="nav-item active" data-tab="overview">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+          Overview
+        </li>
+        <li class="nav-item" data-tab="campaigns">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          Campaign Explorer
+        </li>
+        <li class="nav-item" data-tab="ai-selector">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          AI Campaign Selector
+        </li>
+        <li class="nav-item" data-tab="opusclip">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+          OpusClip Studio
+        </li>
+        <li class="nav-item" data-tab="clips">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+          Clip Library
+        </li>
+        <li class="nav-item" data-tab="stickman">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          Stickman Studio
+        </li>
+        <li class="nav-item" data-tab="renderer">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z"></path></svg>
+          Video Renderer
+        </li>
+        <li class="nav-item" data-tab="publishing">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path></svg>
+          Publishing Manager
+        </li>
+        <li class="nav-item" data-tab="analytics">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+          YouTube Analytics
+        </li>
+        <li class="nav-item" data-tab="earnings">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          Earnings
+        </li>
+        <li class="nav-item" data-tab="tasks">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+          Task Queue
+        </li>
+        <li class="nav-item" data-tab="logs">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+          Logs & Errors
+        </li>
+        <li class="nav-item" data-tab="integrations">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"></path></svg>
+          Integrations
+        </li>
+        <li class="nav-item" data-tab="settings">
+          <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          Settings
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      <header class="top-bar">
+        <h1 class="page-title" id="page-title">Dashboard Overview</h1>
+        <div class="top-actions">
+          <div class="system-status-indicator">
+            <span class="status-dot"></span>
+            <span>Scheduler Active</span>
+          </div>
+          <button class="btn btn-primary" onclick="App.triggerCampaignScan()">Scan Campaigns</button>
+        </div>
+      </header>
+
+      <div class="content-body">
+        <!-- 1. Overview Tab -->
+        <div class="tab-panel active" id="tab-overview">
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-header"><span class="metric-label">Active Campaigns</span></div>
+              <div class="metric-value" id="metric-active-campaigns">0</div>
+              <div class="metric-sub">Monitored creators</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-header"><span class="metric-label">Eligible Campaigns</span></div>
+              <div class="metric-value" style="color:var(--success)" id="metric-eligible-campaigns">0</div>
+              <div class="metric-sub">Commercial rights verified</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-header"><span class="metric-label">Generated Clips</span></div>
+              <div class="metric-value" id="metric-clips">0</div>
+              <div class="metric-sub">Repurposed vertical cuts</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-header"><span class="metric-label">Published Videos</span></div>
+              <div class="metric-value" style="color:var(--primary)" id="metric-published">0</div>
+              <div class="metric-sub">Live YouTube Shorts</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-header"><span class="metric-label">Total Views</span></div>
+              <div class="metric-value" id="metric-total-views">0</div>
+              <div class="metric-sub">Verified audience reach</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-header"><span class="metric-label">Campaign Revenue</span></div>
+              <div class="metric-value" style="color:var(--success)" id="metric-campaign-rev">$0.00</div>
+              <div class="metric-sub">Prorated view-based bounties</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-header"><span class="metric-label">YouTube Ad Revenue</span></div>
+              <div class="metric-value" style="color:var(--primary)" id="metric-youtube-rev">$0.00</div>
+              <div class="metric-sub">Estimated partner share</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-header"><span class="metric-label">Pending Tasks</span></div>
+              <div class="metric-value" style="color:var(--warning)" id="metric-pending-tasks">0</div>
+              <div class="metric-sub">Background worker queue</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-header"><span class="metric-label">Failed Tasks</span></div>
+              <div class="metric-value" style="color:var(--danger)" id="metric-failed-tasks">0</div>
+              <div class="metric-sub">Requires operator review</div>
+            </div>
+          </div>
+
+          <!-- Chart Card -->
+          <div class="table-container" style="padding:20px; height:360px;">
+            <h3 style="font-size:15px; margin-bottom:16px;">Audience Reach & Revenue Progression</h3>
+            <div style="height:280px; position:relative;">
+              <canvas id="analytics-chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Recent Activity -->
+          <div class="table-container">
+            <div class="table-header-box">
+              <h3 style="font-size:15px;">Recent Autonomous Pipeline Operations</h3>
+              <button class="btn btn-secondary" onclick="App.switchTab('tasks')">View Task Queue</button>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Task ID</th>
+                  <th>Operation</th>
+                  <th>Status</th>
+                  <th>Timestamp</th>
+                </tr>
+              </thead>
+              <tbody id="recent-activity-list"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 2. Campaign Explorer Tab -->
+        <div class="tab-panel" id="tab-campaigns">
+          <div class="table-container">
+            <div class="table-header-box">
+              <div>
+                <h3 style="font-size:16px;">Creator Campaign Marketplace</h3>
+                <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">Discovered campaigns with verified commercial clipping permissions</p>
+              </div>
+              <button class="btn btn-primary" id="btn-scan-campaigns" onclick="App.triggerCampaignScan()">Scan Marketplace</button>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Campaign & ID</th>
+                  <th>Creator</th>
+                  <th>Per 1K Views</th>
+                  <th>Per 100K Views</th>
+                  <th>Rights Status</th>
+                  <th>Campaign State</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="campaigns-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 3. AI Campaign Selector Tab -->
+        <div class="tab-panel" id="tab-ai-selector">
+          <div style="margin-bottom:20px;">
+            <p style="color:var(--text-muted); font-size:14px;">Gemini evaluates multi-factor criteria: Payment Potential (30%), Content Potential (20%), Deadline Feasibility (15%), Rights Verification (15%), Audience Relevance (10%), Reliability (10%).</p>
+          </div>
+          <div id="ai-selector-list"></div>
+        </div>
+
+        <!-- 4. OpusClip Studio Tab -->
+        <div class="tab-panel" id="tab-opusclip">
+          <div class="table-container">
+            <div class="table-header-box">
+              <div>
+                <h3 style="font-size:16px;">OpusClip Repurposing Projects</h3>
+                <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">Long-form source video ingestion and vertical cut extraction</p>
+              </div>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Project ID</th>
+                  <th>Campaign</th>
+                  <th>External ID</th>
+                  <th>Status</th>
+                  <th>Clips Count</th>
+                  <th>Created At</th>
+                </tr>
+              </thead>
+              <tbody id="opusclip-projects-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 5. Clip Library Tab -->
+        <div class="tab-panel" id="tab-clips">
+          <div class="table-container">
+            <div class="table-header-box">
+              <h3 style="font-size:16px;">Generated Vertical Clips</h3>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Duration</th>
+                  <th>Virality Score</th>
+                  <th>Render Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="clips-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 6. Stickman Studio Tab -->
+        <div class="tab-panel" id="tab-stickman">
+          <div style="margin-bottom:16px;">
+            <h3 style="font-size:16px;">Original Stickman Mascot - 10 Expressive States</h3>
+            <p style="color:var(--text-muted); font-size:13px; margin-top:4px;">Custom vector mascot dynamically composited via FFmpeg based on AI contextual cues.</p>
+          </div>
+          <div class="stickman-grid" id="stickman-gallery-grid"></div>
+        </div>
+
+        <!-- 7. Video Renderer Tab -->
+        <div class="tab-panel" id="tab-renderer">
+          <div class="table-container">
+            <div class="table-header-box">
+              <div>
+                <h3 style="font-size:16px;">Rendered Videos Queue</h3>
+                <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">1080x1920 vertical video output with Stickman overlays, voiceover, and subtitles</p>
+              </div>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Clip Title</th>
+                  <th>Format</th>
+                  <th>Duration</th>
+                  <th>Monetization Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="rendered-videos-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 8. Publishing Manager Tab -->
+        <div class="tab-panel" id="tab-publishing">
+          <div class="metric-card" style="margin-bottom:20px; display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <h3 style="font-size:16px; margin-bottom:4px;">Daily YouTube Upload Quota</h3>
+              <p style="color:var(--text-muted); font-size:13px;" id="publishing-quota-meter">Checking quota...</p>
+            </div>
+            <button class="btn btn-secondary" onclick="App.connectGoogleOAuth()">Connect YouTube Channel</button>
+          </div>
+
+          <div class="table-container">
+            <div class="table-header-box">
+              <h3 style="font-size:16px;">Publishing History & Scheduled Uploads</h3>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Upload ID</th>
+                  <th>Title</th>
+                  <th>Status</th>
+                  <th>Published / Scheduled</th>
+                  <th>Destination</th>
+                </tr>
+              </thead>
+              <tbody id="publishing-queue-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 9. YouTube Analytics Tab -->
+        <div class="tab-panel" id="tab-analytics">
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <span class="metric-label">Total Verified Views</span>
+              <div class="metric-value" id="analytics-total-views">0</div>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Consolidated Revenue</span>
+              <div class="metric-value" style="color:var(--success)" id="analytics-total-rev">$0.00</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Earnings Tab -->
+        <div class="tab-panel" id="tab-earnings">
+          <div class="table-container">
+            <div class="table-header-box">
+              <div>
+                <h3 style="font-size:16px;">Campaign Clipping Payouts</h3>
+                <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">Strictly separated from YouTube AdSense earnings; calculated on verified qualified views.</p>
+              </div>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Campaign</th>
+                  <th>Total Views</th>
+                  <th>Qualified Views</th>
+                  <th>Reward Rate</th>
+                  <th>Pending ($)</th>
+                  <th>Approved ($)</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="earnings-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 11. Task Queue Tab -->
+        <div class="tab-panel" id="tab-tasks">
+          <div class="table-container">
+            <div class="table-header-box">
+              <div>
+                <h3 style="font-size:16px;">Autonomous Task State Machine</h3>
+                <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">Real-time task tracking with crash recovery and persistent retry policies</p>
+              </div>
+              <button class="btn btn-secondary" onclick="API.recoverTasks().then(() => App.loadTasks())">Run Task Recovery</button>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Task ID</th>
+                  <th>Task Type</th>
+                  <th>Status</th>
+                  <th>Retries</th>
+                  <th>Created At</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="tasks-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 12. Logs & Errors Tab -->
+        <div class="tab-panel" id="tab-logs">
+          <div class="table-container" style="padding:20px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+              <h3 style="font-size:16px;">Rotating System Logs & Error Traces</h3>
+              <button class="btn btn-secondary" onclick="App.loadLogsPage()">Refresh Logs</button>
+            </div>
+            <div class="log-terminal" id="logs-terminal-view">Loading logs...</div>
+          </div>
+        </div>
+
+        <!-- 13. Integrations Tab -->
+        <div class="tab-panel" id="tab-integrations">
+          <div style="margin-bottom:16px;">
+            <h3 style="font-size:16px;">Platform Integrations & External Adapters</h3>
+            <p style="color:var(--text-muted); font-size:13px; margin-top:4px;">Real connection state verification. When an API key is missing, clearly flagged as unconfigured.</p>
+          </div>
+          <div class="metrics-grid" id="integrations-cards-grid"></div>
+
+          <div class="table-container" style="padding:20px; margin-top:24px;">
+            <h3 style="font-size:15px; margin-bottom:16px;">Quick API Credential Update</h3>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+              <div>
+                <label style="display:block; font-size:13px; color:var(--text-muted); margin-bottom:6px;">Google Gemini API Key</label>
+                <input type="password" id="input-gemini-key" placeholder="AIzaSy..." style="width:100%; padding:10px; background:#0F172A; border:1px solid var(--border-color); color:#fff; border-radius:6px;">
+              </div>
+              <div>
+                <label style="display:block; font-size:13px; color:var(--text-muted); margin-bottom:6px;">OpusClip API Key</label>
+                <input type="password" id="input-opusclip-key" placeholder="opus_live_..." style="width:100%; padding:10px; background:#0F172A; border:1px solid var(--border-color); color:#fff; border-radius:6px;">
+              </div>
+            </div>
+            <button class="btn btn-primary" style="margin-top:16px;" onclick="App.saveApiCredentials()">Save Credentials</button>
+          </div>
+        </div>
+
+        <!-- 14. Settings Tab -->
+        <div class="tab-panel" id="tab-settings">
+          <div class="table-container" style="padding:24px;">
+            <h3 style="font-size:16px; margin-bottom:18px;">Automation & Rendering Preferences</h3>
+            <div style="max-width:540px;">
+              <div style="margin-bottom:16px;">
+                <label style="display:block; font-size:13px; color:var(--text-muted); margin-bottom:6px;">Daily YouTube Publish Limit</label>
+                <input type="number" id="setting-daily-limit" value="5" min="1" max="25" style="width:100%; padding:10px; background:#0F172A; border:1px solid var(--border-color); color:#fff; border-radius:6px;">
+              </div>
+              <div style="margin-bottom:16px;">
+                <label style="display:block; font-size:13px; color:var(--text-muted); margin-bottom:6px;">Default Voice Actor (Edge-TTS)</label>
+                <select id="setting-default-voice" style="width:100%; padding:10px; background:#0F172A; border:1px solid var(--border-color); color:#fff; border-radius:6px;">
+                  <option value="en-US-BrianNeural" selected>en-US-BrianNeural (The Viral TikTok & Shorts Voice - Recommended)</option>
+                  <option value="en-US-GuyNeural">en-US-GuyNeural (Casual Streamer Style)</option>
+                  <option value="en-US-ChristopherNeural">en-US-ChristopherNeural (Authoritative Narrative)</option>
+                  <option value="en-US-JennyNeural">en-US-JennyNeural (Dynamic & Expressive)</option>
+                  <option value="hi-IN-MadhurNeural">hi-IN-MadhurNeural (Energetic Hindi)</option>
+                  <option value="en-GB-RyanNeural">en-GB-RyanNeural (British Documentary)</option>
+                </select>
+              </div>
+              <div style="margin-bottom:20px;">
+                <label style="display:block; font-size:13px; color:var(--text-muted); margin-bottom:6px;">Default Render Aspect Ratio</label>
+                <select id="setting-aspect-ratio" style="width:100%; padding:10px; background:#0F172A; border:1px solid var(--border-color); color:#fff; border-radius:6px;">
+                  <option value="9:16">Vertical 9:16 (1080x1920 - Shorts/Reels/TikTok)</option>
+                  <option value="16:9">Horizontal 16:9 (1920x1080 - Standard Video)</option>
+                </select>
+              </div>
+              <button class="btn btn-primary" onclick="App.saveGeneralSettings()">Save System Preferences</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Video Preview Modal -->
+  <div class="modal-overlay" id="video-modal">
+    <div class="modal-content" style="text-align:center;">
+      <h3 style="margin-bottom:16px; font-size:16px;">Video Player Preview</h3>
+      <video id="modal-video-player" controls autoplay style="width:100%; max-height:480px; border-radius:8px; background:#000;"></video>
+      <div style="margin-top:16px; text-align:right;">
+        <button class="btn btn-secondary" onclick="App.closeVideoModal()">Close Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

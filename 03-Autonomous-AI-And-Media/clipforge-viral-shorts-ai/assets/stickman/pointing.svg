@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Pointing Mascot -->
+  <circle cx="150" cy="80" r="45" stroke="#FFFFFF" stroke-width="8" fill="#1E293B" />
+  <!-- Focused Eyes looking left -->
+  <circle cx="130" cy="75" r="6" fill="#F59E0B" />
+  <circle cx="160" cy="75" r="6" fill="#F59E0B" />
+  <path d="M 135 95 Q 150 102 165 95" stroke="#F59E0B" stroke-width="4" fill="none" stroke-linecap="round" />
+  <!-- Spine -->
+  <line x1="150" y1="125" x2="150" y2="250" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <!-- Left arm pointing decisively outward -->
+  <path d="M 150 155 L 80 145 L 35 140" stroke="#38BDF8" stroke-width="10" fill="none" stroke-linecap="round" />
+  <polygon points="30,140 45,130 45,150" fill="#38BDF8" />
+  <!-- Right hand on hip -->
+  <path d="M 150 155 L 195 180 L 175 220" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <!-- Legs -->
+  <line x1="150" y1="250" x2="110" y2="360" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <line x1="150" y1="250" x2="190" y2="360" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+</svg>

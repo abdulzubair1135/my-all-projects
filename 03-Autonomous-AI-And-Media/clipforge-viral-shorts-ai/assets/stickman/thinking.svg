@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Thinking Mascot -->
+  <circle cx="150" cy="80" r="45" stroke="#FFFFFF" stroke-width="8" fill="#1E293B" />
+  <!-- Eyes looking upward -->
+  <circle cx="135" cy="65" r="5" fill="#A855F7" />
+  <circle cx="165" cy="65" r="5" fill="#A855F7" />
+  <!-- Thoughtful squiggle mouth -->
+  <path d="M 135 98 Q 145 92 155 98 Q 165 104 170 98" stroke="#A855F7" stroke-width="4" fill="none" stroke-linecap="round" />
+  <!-- Thought bubble -->
+  <circle cx="210" cy="40" r="8" fill="#A855F7" opacity="0.8" />
+  <circle cx="230" cy="25" r="14" fill="#A855F7" opacity="0.8" />
+  <text x="225" y="30" font-size="16" fill="#FFFFFF" font-family="sans-serif">?</text>
+  <!-- Spine -->
+  <line x1="150" y1="125" x2="150" y2="250" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <!-- Right hand on chin -->
+  <path d="M 150 160 L 190 180 L 170 115" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <!-- Left arm crossed -->
+  <line x1="150" y1="160" x2="105" y2="210" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <!-- Legs -->
+  <line x1="150" y1="250" x2="120" y2="360" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <line x1="150" y1="250" x2="180" y2="360" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+</svg>

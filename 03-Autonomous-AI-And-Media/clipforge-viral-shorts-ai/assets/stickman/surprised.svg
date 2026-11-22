@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Surprised Mascot -->
+  <circle cx="150" cy="75" r="48" stroke="#FFFFFF" stroke-width="8" fill="#1E293B" />
+  <!-- Big wide eyes -->
+  <circle cx="130" cy="68" r="9" fill="#FFFFFF" />
+  <circle cx="130" cy="68" r="4" fill="#000000" />
+  <circle cx="170" cy="68" r="9" fill="#FFFFFF" />
+  <circle cx="170" cy="68" r="4" fill="#000000" />
+  <!-- O-shaped mouth -->
+  <circle cx="150" cy="98" r="12" fill="#EF4444" stroke="#FFFFFF" stroke-width="4" />
+  <!-- Exclamation markers -->
+  <path d="M 115 20 L 120 40 M 185 20 L 180 40" stroke="#FBBF24" stroke-width="5" stroke-linecap="round" />
+  <!-- Spine -->
+  <line x1="150" y1="123" x2="150" y2="250" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <!-- Hands on cheeks / head in shock -->
+  <path d="M 150 160 L 105 130 L 115 90" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <path d="M 150 160 L 195 130 L 185 90" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <!-- Legs slightly bent -->
+  <path d="M 150 250 L 120 305 L 110 360" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <path d="M 150 250 L 180 305 L 190 360" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+</svg>

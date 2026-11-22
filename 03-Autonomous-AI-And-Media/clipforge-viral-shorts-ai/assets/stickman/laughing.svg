@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Laughing Mascot -->
+  <circle cx="150" cy="80" r="45" stroke="#FFFFFF" stroke-width="8" fill="#1E293B" />
+  <!-- Happy closed squinting eyes -->
+  <path d="M 125 75 Q 135 65 145 75" stroke="#38BDF8" stroke-width="5" fill="none" stroke-linecap="round" />
+  <path d="M 155 75 Q 165 65 175 75" stroke="#38BDF8" stroke-width="5" fill="none" stroke-linecap="round" />
+  <!-- Huge open laughing smile -->
+  <path d="M 130 92 Q 150 120 170 92 Z" fill="#EF4444" stroke="#FFFFFF" stroke-width="4" />
+  <!-- Spine tilted back -->
+  <line x1="150" y1="125" x2="145" y2="250" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <!-- Hands holding stomach -->
+  <path d="M 148 160 L 110 195 L 140 215" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <path d="M 148 160 L 185 195 L 155 215" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <!-- Legs kicking in laughter -->
+  <line x1="145" y1="250" x2="105" y2="355" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <line x1="145" y1="250" x2="195" y2="345" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+</svg>

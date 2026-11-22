@@ -1,4 +1,4 @@
-# Master Engineering Portfolio & Multi-Domain Systems (69 Production Projects)
+# Master Engineering Portfolio & Multi-Domain Systems (71 Production Projects)
 ### Author: Shaikh Abdul Zubair Abdul Kabir
 **BCA Final Year | SRK Institute of Business Administration and Computer Education**  
 *Email: abdulzubair221@gmail.com | GitHub: [abdulzubair1135](https://github.com/abdulzubair1135)*
@@ -60,7 +60,7 @@ Available directly in [Resume/](./Resume):
 - 🚀 [**Rentany Rental Platform**](./02-Offline-Mesh-And-Android-Systems/rentany-rental-platform) (02-Offline-Mesh-And-Android-Systems/rentany-rental-platform)
 - 🚀 [**Z Music Player**](./02-Offline-Mesh-And-Android-Systems/z-music-player) (02-Offline-Mesh-And-Android-Systems/z-music-player)
 
-### 📁 [03-Autonomous-AI-And-Media/](./03-Autonomous-AI-And-Media) — Autonomous AI & Media Synthesis (11 Projects)
+### 📁 [03-Autonomous-AI-And-Media/](./03-Autonomous-AI-And-Media) — Autonomous AI & Media Synthesis (12 Projects)
 *AI agents, computer vision, video repurposing, TTS and automated media generators*
 
 - 🚀 [**Ai Creator Video Automation**](./03-Autonomous-AI-And-Media/ai-creator-video-automation) (03-Autonomous-AI-And-Media/ai-creator-video-automation)
@@ -70,12 +70,13 @@ Available directly in [Resume/](./Resume):
 - 🚀 [**Aura Autonomous Ai System**](./03-Autonomous-AI-And-Media/aura-autonomous-ai-system) (03-Autonomous-AI-And-Media/aura-autonomous-ai-system)
 - 🚀 [**Auto Yt Generator**](./03-Autonomous-AI-And-Media/auto-yt-generator) (03-Autonomous-AI-And-Media/auto-yt-generator)
 - 🚀 [**Autonomous Web Agent Ide**](./03-Autonomous-AI-And-Media/autonomous-web-agent-ide) (03-Autonomous-AI-And-Media/autonomous-web-agent-ide)
+- 🚀 [**Clipforge Viral Shorts Ai**](./03-Autonomous-AI-And-Media/clipforge-viral-shorts-ai) (03-Autonomous-AI-And-Media/clipforge-viral-shorts-ai)
 - 🚀 [**My Custom Ai Pytorch**](./03-Autonomous-AI-And-Media/my-custom-ai-pytorch) (03-Autonomous-AI-And-Media/my-custom-ai-pytorch)
 - 🚀 [**My Helper Agent**](./03-Autonomous-AI-And-Media/my-helper-agent) (03-Autonomous-AI-And-Media/my-helper-agent)
 - 🚀 [**Omnidev Ai Synthesizer**](./03-Autonomous-AI-And-Media/omnidev-ai-synthesizer) (03-Autonomous-AI-And-Media/omnidev-ai-synthesizer)
 - 🚀 [**Stickforge Ai Animation**](./03-Autonomous-AI-And-Media/stickforge-ai-animation) (03-Autonomous-AI-And-Media/stickforge-ai-animation)
 
-### 📁 [04-Game-Development-Godot-And-Unity/](./04-Game-Development-Godot-And-Unity) — Game Development (Godot 4 & Unity 3D) (15 Projects)
+### 📁 [04-Game-Development-Godot-And-Unity/](./04-Game-Development-Godot-And-Unity) — Game Development (Godot 4 & Unity 3D) (16 Projects)
 *2D/3D game engines, procedural generation, custom shaders, and physics simulations*
 
 - 🚀 [**360 Journey Panorama**](./04-Game-Development-Godot-And-Unity/360-journey-panorama) (04-Game-Development-Godot-And-Unity/360-journey-panorama)
@@ -88,6 +89,7 @@ Available directly in [Resume/](./Resume):
 - 🚀 [**Isekai World Adventure**](./04-Game-Development-Godot-And-Unity/isekai-world-adventure) (04-Game-Development-Godot-And-Unity/isekai-world-adventure)
 - 🚀 [**Minecraft 3D Voxel Engine**](./04-Game-Development-Godot-And-Unity/minecraft-3d-voxel-engine) (04-Game-Development-Godot-And-Unity/minecraft-3d-voxel-engine)
 - 🚀 [**Pixel Art Assets**](./04-Game-Development-Godot-And-Unity/pixel-art-assets) (04-Game-Development-Godot-And-Unity/pixel-art-assets)
+- 🚀 [**Procedural 3D Blender Assets**](./04-Game-Development-Godot-And-Unity/procedural-3d-blender-assets) (04-Game-Development-Godot-And-Unity/procedural-3d-blender-assets)
 - 🚀 [**Retro Snake Engine**](./04-Game-Development-Godot-And-Unity/retro-snake-engine) (04-Game-Development-Godot-And-Unity/retro-snake-engine)
 - 🚀 [**Shadow Kingdom 2D Rpg**](./04-Game-Development-Godot-And-Unity/shadow-kingdom-2d-rpg) (04-Game-Development-Godot-And-Unity/shadow-kingdom-2d-rpg)
 - 🚀 [**Slikj Water Physics**](./04-Game-Development-Godot-And-Unity/slikj-water-physics) (04-Game-Development-Godot-And-Unity/slikj-water-physics)
@@ -119,4 +121,4 @@ Available directly in [Resume/](./Resume):
 - **Databases:** MongoDB, PostgreSQL, SQLite, Room DB, Firebase Firestore.
 
 ---
-**Total Projects Cataloged & Active:** 69 Projects
+**Total Projects Cataloged & Active:** 71 Projects

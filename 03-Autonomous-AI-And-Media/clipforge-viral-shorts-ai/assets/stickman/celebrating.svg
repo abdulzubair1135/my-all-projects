@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Celebrating Mascot -->
+  <circle cx="150" cy="75" r="45" stroke="#FFFFFF" stroke-width="8" fill="#1E293B" />
+  <!-- Star eyes -->
+  <polygon points="135,68 138,76 146,76 140,81 142,89 135,84 128,89 130,81 124,76 132,76" fill="#F59E0B" />
+  <polygon points="165,68 168,76 176,76 170,81 172,89 165,84 158,89 160,81 154,76 162,76" fill="#F59E0B" />
+  <!-- Joyful open mouth -->
+  <path d="M 135 95 Q 150 115 165 95 Z" fill="#10B981" stroke="#FFFFFF" stroke-width="3" />
+  <!-- Confetti sparkles -->
+  <circle cx="80" cy="50" r="5" fill="#EC4899" />
+  <circle cx="220" cy="40" r="6" fill="#3B82F6" />
+  <circle cx="240" cy="70" r="4" fill="#F59E0B" />
+  <circle cx="60" cy="90" r="4" fill="#10B981" />
+  <!-- Spine leaping -->
+  <line x1="150" y1="120" x2="150" y2="240" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <!-- Both arms raised in V-victory -->
+  <path d="M 150 145 L 90 90 L 70 50" stroke="#F59E0B" stroke-width="10" fill="none" stroke-linecap="round" />
+  <path d="M 150 145 L 210 90 L 230 50" stroke="#F59E0B" stroke-width="10" fill="none" stroke-linecap="round" />
+  <!-- Jumping legs -->
+  <path d="M 150 240 L 115 290 L 95 340" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+  <path d="M 150 240 L 185 290 L 205 340" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+</svg>
