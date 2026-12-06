@@ -28,13 +28,32 @@ __pycache__/
 chrome_profile/
 deepseek_profile/
 browser_data/
+brave_youtube_profile/
+browser_profile/
+browser/user_data/
 storage/downloads/
 pipeline_output/
- 
-chrome_profile/
-storage/downloads/
 *.bin
 *.mp4
 *.so
 *.apk
+
+# Security: Secrets, Environment Files & Credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*client_secret*.json*
+youtube_token.json
+*credentials*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*api key.txt
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
 
